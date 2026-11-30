@@ -9,3 +9,16 @@ def isi_sandwich(*kumpulan_isi):
 isi_sandwich('Telur', 'tomat')
 isi_sandwich('Daging', 'Mie')
 isi_sandwich('Sosis', 'Cabe', 'Tomat', 'Keju')
+
+# Latihan 13 bab 8
+
+def build_profile(first, last, **user_info):
+	"""membuat dictionary yang berisi semua yang kita tahu tentang user."""
+	user_info['first_name'] = first
+	user_info['last_name'] = last
+
+	return user_info
+
+about_me = build_profile('Jovan', 'Febrian', location='Jakarta', age='24', religion='Christ')
+
+print(f"\n{about_me}")

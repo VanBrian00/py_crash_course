@@ -21,4 +21,16 @@ def build_profile(first, last, **user_info):
 
 about_me = build_profile('Jovan', 'Febrian', location='Jakarta', age='24', religion='Christ')
 
-print(f"\n{about_me}")
+print(f"\n{about_me}\n")
+
+# Latihan 14 bab 8
+
+def car_info(merk, tipe, **info):
+	"""fungsi untuk menampung info sebuah mobil"""
+	info['merk'] = merk
+	info['tipe'] = tipe
+	return info
+
+my_car = car_info('Honda', 'Civic GT', warna = 'Hitam', bahan_bakar = 'bensin')
+
+print(my_car)

@@ -1,15 +1,21 @@
 def greet_user(nama):
     """Display a simple greeting."""
     print(f"Hello, {nama.title()}!")
-    
+  
+# manggil fungsi greeter_user dengan argumen "Jovan" 
 greet_user('Jovan')
 
 def get_formatted_name(first_name, last_name, middle_name=''):
     """Return a full name, neatly formatted"""
+    # Kalau ada nama tengah
     if middle_name:
         full_name = f'{first_name} {middle_name} {last_name}'
+        
+    # Kalau gk ada nama tengah
     else:
         full_name = f"{first_name} {last_name}"
+
+    # memberikan nilai full_name ke pemanggil fungsi, dalam kondisi Title.
     return full_name.title()
 
 #perulangan tak terbatas

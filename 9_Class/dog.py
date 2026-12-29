@@ -15,3 +15,11 @@ class Dog:
 	def roll_over(self):
 		"""Method untuk mensimulasikan kemampuan berguling seekor anjing"""
 		print(f"{self.name} rolled over!")
+
+my_first_dog = Dog('Tono', 3)
+
+print(f"Nama anjing ku adalah {my_first_dog.name}.")
+print(f"Umurnya {my_first_dog.age} Tahun.\n")
+
+my_first_dog.sit()
+my_first_dog.roll_over()

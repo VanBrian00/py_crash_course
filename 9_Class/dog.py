@@ -16,6 +16,7 @@ class Dog:
 		"""Method untuk mensimulasikan kemampuan berguling seekor anjing"""
 		print(f"{self.name} rolled over!")
 
+# membuat instance dan memasukkannya ke variabel
 my_first_dog = Dog('Tono', 3)
 
 print(f"Nama anjing ku adalah {my_first_dog.name}.")
